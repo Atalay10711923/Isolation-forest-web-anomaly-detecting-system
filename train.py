@@ -3,8 +3,6 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 "isolation forest için"
-from src.data_loader import load_csic_dataset
-from src.feature_extractor import extract_content_features
 from src.model import AnomalyDetectorModel
 "davranış modeli için :"
 from src.data_loader import load_access_log, load_csic_dataset
